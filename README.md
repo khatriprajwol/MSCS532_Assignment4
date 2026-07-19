@@ -46,7 +46,7 @@ pq.is_empty()                   # False
 
 ## Summary of findings
 
-- Heapsort ran in Θ(n log n) on every distribution: its time at n = 16,000 varied by under 10 percent across random, sorted, and reverse-sorted input, because build_max_heap erases the input order before extraction begins.
+- Heapsort ran in Θ(n log n) on every distribution: its time at n = 16,000 varied by under 12 percent across random, sorted, and reverse-sorted input, because build_max_heap erases the input order before extraction begins.
 - Randomized Quicksort was 15 to 25 percent faster than heapsort on all three distributions, a pure constant-factor gap from cache-friendly linear partition scans versus heapsort's strided sift-downs.
 - Merge Sort matched quicksort on random input and was fastest on ordered input in Python, at the cost of Θ(n) auxiliary space; heapsort is the only one of the three that sorts in O(1) extra space.
 - The scheduler simulation under sustained overload showed pure priority scheduling starving low-priority tasks (worst wait 1,127 ticks, 31.5% deadlines met), while aging via increase_key bounded the worst wait at 414 ticks at the cost of overall deadline compliance, an explicit fairness-versus-throughput tradeoff.
